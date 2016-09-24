@@ -41,3 +41,22 @@ Flow of the App explained as shown below:
 4.User must enter correct username and password for the application to move to the home page.
 
 ![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Application_correct_credentials.png)
+
+5.A new user can register by clicking on ‘No account yet? Create one’ button. By clicking on this button, application will be redirected to registration page.
+
+![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Registration_page.png)
+
+6.User must enter name, email id, password and confirm password fields to complete the registration.
+
+![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Registration_with_details.png)
+
+7.From the login page, user can also login through Facebook login. By clicking on ‘Log in with Facebook button’ application will be redirected to Facebook log in page.
+
+![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Facebook_Login.png)
+
+![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Facebook_correct_credentials.png)
+
+8.Following is the home page of our application. User will be redirected to home page by logging into the system either through application login or through Facebook login.
+
+![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Home_Page_for_OneStopForCS.png)
+
