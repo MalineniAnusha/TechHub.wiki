@@ -58,5 +58,27 @@ Flow of the App explained as shown below:
 
 8.Following is the home page of our application. User will be redirected to home page by logging into the system either through application login or through Facebook login.
 
-![](https://github.com/MalineniAnusha/ASE-Project/blob/master/Documentation/Screenshots/Home_Page_for_OneStopForCS.png)
+9.On Clicking the PPT button, user is navigated to SlideShare Search Page where user can search PPT’s.
+
+10.User search for PPT on Android topic 
+
+11.On click of search button, results are shown below.
+
+12.On clicking any of the search results , we will be redirected  to SlideShare PPT.
+
+13.On clicking the PPT icon, user is redirected through browser to open PPT.
+
+14.On clicking events image, application will be redirected to the following page.
+
+15.Application retrieves the nearby events based on the user’s current location. Event places will be displayed on the map as follows.
+
+16.Names of the events will also be displayed on the application. By clicking on side bar, events names will be displayed.
+
+17.Event details will be displayed by clicking on respective event. Event details includes date, place and address.
+
+18.On clicking the scanner button, camera is accessed to scan the bar code.
+
+19.When scan is clicked, the product id is scanned and displayed.
+
+
 
